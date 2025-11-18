@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "rIMe1v6z4X0=",
+  "dgSpecHash": "r9Qob22qOHo=",
   "success": true,
-  "projectFilePath": "D:\\next\\Demo1\\Demo1\\Demo1.csproj",
+  "projectFilePath": "D:\\C#_Service\\Demo1\\Demo1\\Demo1.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Admin\\.nuget\\packages\\automapper\\15.1.0\\automapper.15.1.0.nupkg.sha512",
     "C:\\Users\\Admin\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
